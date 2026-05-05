@@ -1,0 +1,11 @@
+{
+  "name": "@agent-compositor/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": { "compositor": "./dist/index.js" },
+  "dependencies": {
+    "@agent-compositor/core": "*",
+    "@agent-compositor/adapters": "*"
+  },
+  "scripts": { "build": "tsc" }
+}
